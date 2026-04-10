@@ -58,10 +58,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## 🌐 Live Demo
-
-👉 Add your Streamlit deployed link here
-
 ## 📊 How It Works
 
 * User enters health parameters (age, blood pressure, cholesterol, etc.)
